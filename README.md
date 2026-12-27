@@ -75,4 +75,3 @@ Currently maintaining **[DraftDesk](https://github.com/Faturahman-Dev/DraftDesk)
 <!-- Ganti tautan di bawah dengan kontak asli kamu, atau hapus baris yang tidak dipakai -->
 - **GitHub:** [@Faturahman-Dev](https://github.com/Faturahman-Dev)
 - **Email:** `agungfaturahman323@gmail.com`
-- **Portfolio / Instagram / LinkedIn:** `[Add link here]`
